@@ -48,8 +48,12 @@
 #endif
 
 #ifndef MICROPY_PY_SYS_PATH_DEFAULT
-#define MICROPY_PY_SYS_PATH_DEFAULT ".frozen:~/.micropython/lib:/usr/lib/micropython"
+#define MICROPY_PY_SYS_PATH_DEFAULT ".frozen:~/.micropython/lib:/usr/lib/micropython:/tmp/app/exec/mpylib"
 #endif
+
+#define MICROPY_PY_GC_HEAP_SIZE  (1024 * 1024 + 1920 * 1080 * 3)
+
+#define MICROPY_DEBUG_VERBOSE    (0)
 
 #define MP_STATE_PORT MP_STATE_VM
 
